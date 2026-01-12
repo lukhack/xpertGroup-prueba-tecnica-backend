@@ -1,0 +1,38 @@
+CLAUDE
+# Dependencies
+node_modules/
+
+# Production build
+dist/
+
+# Environment variables
+.env
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Test coverage
+coverage/
+.nyc_output/
+
+# Temporary files
+tmp/
+temp/
+
+.claude/
+claude.*
+*.claude
+*.claude.json
+*.claude.md
